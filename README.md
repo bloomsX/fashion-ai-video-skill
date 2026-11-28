@@ -21,7 +21,7 @@ Send a product photo and a motion reference video (plus a model photo when you h
 1. Read the product photo and lock the model photo and the product photo as immutable references.
 2. Probe the reference video and extract keyframes with ffmpeg.
 3. Split the video into scenes of at most 5 seconds each.
-4. Build a storyboard, one block per scene: time, shot, camera, motion, keyframes, locked model, locked product, voiceover, purpose.
+4. Build a storyboard, one block per scene: time, shot, camera, motion, keyframes, locked model, locked product, voiceover + VO sync (expression, lips, head), purpose.
 5. Write one motion-control prompt per scene, ready to paste into Seedance or Dreamina.
 6. Write a sales caption with hashtags for TikTok and Shopee.
 7. Run a QC check before delivery.

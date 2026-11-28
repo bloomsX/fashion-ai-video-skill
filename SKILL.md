@@ -36,6 +36,7 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 - Model lock: the model photo locks the face, the hairstyle, the hair colour, the head shape, the body proportions, the glasses, and the accessories. Use the exact model in every scene. Never redesign, reinterpret, replace, or modify the model.
 - Product lock: the product photo locks the exact item, its colour, its material, its details, and its style. Use the exact product in every scene. Never change its colour, its style, or its details.
 - The lock changes only when the user sends a new photo. A new scene never changes the lock.
+- VO sync lock: the facial expression, the lip movement, and the head movement stay in sync with the voiceover. The expression matches the voiceover tone in each scene. The lips move with the spoken voiceover words. The head nods and tilts on the voiceover emphasis. When a scene has no voiceover, skip the lip sync and keep the expression and the head movement from the reference.
 - Every storyboard block and every scene prompt names the locked model and the locked product.
 
 ## Workflow
@@ -66,7 +67,7 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 ### 5. Build the storyboard
 
 - Build the storyboard after the scene split and before you write the prompts.
-- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, the locked model, the locked product, the voiceover script, and the purpose of the scene.
+- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, the locked model, the locked product, the voiceover script, the expression, the lip sync, and the head movement for the voiceover, and the purpose of the scene.
 - The voiceover is the host speaking in Bahasa Indonesia. It explains the product advantages, the motif, the fabric texture, the styling, and the host's own take. Keep one idea per scene and time it to the scene length.
 - The voiceover and the caption share the same selling points but use different words.
 - Shot types to use: Full body for the opening pose and the main movement, Medium shot for the closing pose, Close-up for a product detail.
@@ -83,6 +84,7 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 - Keep the exact outfit from the product photo. Do not change its colour or its style.
 - Name the camera movement in every scene. Camera movement is required in every shot. Only zoom in and zoom out are banned.
 - Deliver one prompt per copy box so the user can paste each scene separately.
+- When a scene has a voiceover, add the sync clause to the prompt: lips move in sync with the spoken voiceover, facial expression matches the voiceover tone, head nods in sync with the voiceover emphasis.
 
 Scene prompt template:
 
@@ -127,7 +129,7 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 
 ## Negative prompt
 
-- Use this negative prompt on every scene unless the user gives another one: no identity changes, no face swapping, no clothing changes, no body proportion changes, no additional characters, no invented gestures, no random camera movements, no distorted hands, no extra fingers.
+- Use this negative prompt on every scene unless the user gives another one: no identity changes, no face swapping, no clothing changes, no body proportion changes, no additional characters, no invented gestures, no random camera movements, no distorted hands, no extra fingers, no lips out of sync with the voiceover, no frozen face, no random head movements.
 - Add the standing character rule to every video prompt: no costume changes, no different glasses colour, no distorted faces, no extra fingers.
 
 ## Delivery format
