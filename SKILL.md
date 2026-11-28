@@ -71,6 +71,7 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 - Name the camera movement in every scene. Camera movement is required in every shot. Only zoom in and zoom out are banned.
 - Give each scene one job. Scene 1 hooks the viewer. Scene 2 shows the fit and the movement. Scene 3 shows the detail and closes the video.
 - When there is no reference video, the storyboard defines the poses. Write the poses from the product, not from a video.
+- When there is no reference video, generate one still image per key pose from the locked model photo and attach the stills with the prompts. The generator needs the model photo and the key poses as images, not only as text.
 - Read `references/storyboard-example-kemeja.md` for a full example: a plain white shirt, 3 scenes, 15 seconds, with the storyboard, the scene prompts, and the caption.
 
 ### 6. Write one prompt per scene
