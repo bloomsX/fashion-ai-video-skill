@@ -66,7 +66,9 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 ### 5. Build the storyboard
 
 - Build the storyboard after the scene split and before you write the prompts.
-- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, the locked model, the locked product, and the purpose of the scene.
+- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, the locked model, the locked product, the voiceover script, and the purpose of the scene.
+- The voiceover is the host speaking in Bahasa Indonesia. It explains the product advantages, the motif, the fabric texture, the styling, and the host's own take. Keep one idea per scene and time it to the scene length.
+- The voiceover and the caption share the same selling points but use different words.
 - Shot types to use: Full body for the opening pose and the main movement, Medium shot for the closing pose, Close-up for a product detail.
 - Name the camera movement in every scene. Camera movement is required in every shot. Only zoom in and zoom out are banned.
 - Give each scene one job. Scene 1 hooks the viewer. Scene 2 shows the fit and the movement. Scene 3 shows the detail and closes the video.
@@ -132,6 +134,7 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 
 - Give one scene prompt per copy box, in order, each in its own code block.
 - Give the storyboard first, one block per scene, before the prompt boxes.
+- Give the voiceover script with each scene block, in Bahasa Indonesia.
 - Give the sales caption in its own code block.
 - Give the keyframe list as timestamps with one line of pose description each.
 - Say the total scene count, the video duration, and the output lock in one short line before the boxes.

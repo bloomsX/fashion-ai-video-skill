@@ -18,6 +18,7 @@ Output lock: 1080x1920 (1080p), 60fps, 9:16. Motion strength 70/100.
 - Camera: slow dolly-in, medium shot closing toward the model.
 - Motion: model stands straight and smiles, both hands adjust the shirt collar, then one hand slides down the front placket.
 - Keyframes: 1.2s hands on the collar, 3.7s hand sliding down the placket.
+- VO (host): "Kemeja putih polos, tapi potongannya yang bikin beda. Kerahnya tegas, bahannya katun adem."
 - Purpose: hook the viewer with the clean white shirt and the sharp collar.
 
 ### Scene 2 — 0:05-0:10, Full body, fit and movement
@@ -26,6 +27,7 @@ Output lock: 1080x1920 (1080p), 60fps, 9:16. Motion strength 70/100.
 - Camera: slow tracking shot, following the model as she turns.
 - Motion: model turns slowly to the side and back, one hand on the hip, the other lightly holding the shirt hem so the oversized cut and the drape show.
 - Keyframes: 6.1s mid-turn with hand on hip, 8.5s back to front with hand on the hem.
+- VO (host): "Motifnya polos, jadi gampang banget dipaduin. Oversized tapi tetap rapi, jatuhannya enak dilihat."
 - Purpose: show the fit, the oversized cut, and how the fabric moves.
 
 ### Scene 3 — 0:10-0:15, Close-up, detail and close
@@ -34,6 +36,7 @@ Output lock: 1080x1920 (1080p), 60fps, 9:16. Motion strength 70/100.
 - Camera: slow dolly-in on the collar and buttons, ending on a warm smile.
 - Motion: model touches the top button with two fingers, then smooths the collar with one hand and smiles at the camera.
 - Keyframes: 11.0s fingers on the top button, 13.4s hand smoothing the collar.
+- VO (host): "Lihat detailnya, kancingnya rapi, tekstur katunnya halus. Styling gini aja udah cakep buat kerja atau hangout. Cek keranjang kuning ya."
 - Purpose: show the detail (collar, buttons, fabric) and close with a friendly smile.
 
 ## Scene prompts
@@ -77,6 +80,7 @@ no identity changes, no face swapping, no clothing changes, no body proportion c
 
 - Wajah dan outfit sama di semua scene: kemeja putih polos, chino hitam, hijab hitam, tas coklat, sneakers putih.
 - Model dan produk cocok dengan foto yang di-lock di semua scene.
+- Tiap scene punya voiceover host yang menjelaskan kelebihan produk, motif, tekstur bahan, styling, atau pendapat host.
 - Timestamp keyframe masuk dalam rentang scene-nya (1.2 dan 3.7 di scene 1; 6.1 dan 8.5 di scene 2; 11.0 dan 13.4 di scene 3).
 - Semua prompt membawa 1080x1920, 60fps, dan 9:16.
 - Kamera bergerak di tiap scene (dolly-in, tracking, dolly-in), tanpa zoom.
