@@ -2,7 +2,13 @@
 
 Product: plain white long-sleeve shirt, oversized cut, cool cotton, sharp collar. Worn with black chinos, a black hijab, a brown crossbody bag, and white sneakers.
 Total length: 15 seconds, 3 scenes. No reference video. The storyboard defines the poses.
-Output lock: 1080x1920, 60fps, 9:16. Motion strength 70/100.
+Output lock: 1080x1920 (1080p), 60fps, 9:16. Motion strength 70/100.
+
+## Locks
+
+- Model lock: the model from the product look image. Young woman, black hijab, same face in every scene. Never redesign, reinterpret, replace, or modify her.
+- Product lock: the exact plain white oversized long-sleeve shirt with a sharp collar, black chinos, brown crossbody bag, and white sneakers. Never change its colour, its style, or its details.
+- Every scene below uses the locked model and the locked product.
 
 ## Storyboard
 
@@ -70,6 +76,7 @@ no identity changes, no face swapping, no clothing changes, no body proportion c
 ## QC
 
 - Wajah dan outfit sama di semua scene: kemeja putih polos, chino hitam, hijab hitam, tas coklat, sneakers putih.
+- Model dan produk cocok dengan foto yang di-lock di semua scene.
 - Timestamp keyframe masuk dalam rentang scene-nya (1.2 dan 3.7 di scene 1; 6.1 dan 8.5 di scene 2; 11.0 dan 13.4 di scene 3).
 - Semua prompt membawa 1080x1920, 60fps, dan 9:16.
 - Kamera bergerak di tiap scene (dolly-in, tracking, dolly-in), tanpa zoom.

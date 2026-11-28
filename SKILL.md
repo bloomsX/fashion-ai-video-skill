@@ -24,10 +24,19 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 
 ## Output lock
 
-- Resolution 1080x1920, frame rate 60fps, aspect 9:16, vertical.
+- Resolution 1080x1920 (1080p), frame rate 60fps, aspect 9:16, vertical.
 - Motion strength 70 out of 100 unless the user sets another value.
 - Every scene prompt carries the output lock in its own text.
 - Every scene is at most 5 seconds long.
+- The output lock travels with the model lock and the product lock into every scene prompt.
+
+## Locks
+
+- Lock the model photo and the product photo before you build anything. They are immutable references for the whole video.
+- Model lock: the model photo locks the face, the hairstyle, the hair colour, the head shape, the body proportions, the glasses, and the accessories. Use the exact model in every scene. Never redesign, reinterpret, replace, or modify the model.
+- Product lock: the product photo locks the exact item, its colour, its material, its details, and its style. Use the exact product in every scene. Never change its colour, its style, or its details.
+- The lock changes only when the user sends a new photo. A new scene never changes the lock.
+- Every storyboard block and every scene prompt names the locked model and the locked product.
 
 ## Workflow
 
@@ -57,7 +66,7 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 ### 5. Build the storyboard
 
 - Build the storyboard after the scene split and before you write the prompts.
-- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, and the purpose of the scene.
+- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, the locked model, the locked product, and the purpose of the scene.
 - Shot types to use: Full body for the opening pose and the main movement, Medium shot for the closing pose, Close-up for a product detail.
 - Name the camera movement in every scene. Camera movement is required in every shot. Only zoom in and zoom out are banned.
 - Give each scene one job. Scene 1 hooks the viewer. Scene 2 shows the fit and the movement. Scene 3 shows the detail and closes the video.
@@ -93,6 +102,7 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 ### 8. Run the QC check before delivery
 
 - The face and the outfit stay the same in every scene.
+- The model and the product match the locked photos in every scene.
 - The outfit colour and style match the product photo.
 - The keyframe timestamps fall inside their scene's time range.
 - Every prompt carries 1080x1920, 60fps, and 9:16.
