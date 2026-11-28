@@ -1,0 +1,75 @@
+# Storyboard Example — Kemeja Putih Polos
+
+Product: plain white long-sleeve shirt, oversized cut, cool cotton, sharp collar. Worn with black chinos, a black hijab, a brown crossbody bag, and white sneakers.
+Total length: 15 seconds, 3 scenes. No reference video. The storyboard defines the poses.
+Output lock: 1080x1920, 60fps, 9:16. Motion strength 70/100.
+
+## Storyboard
+
+### Scene 1 — 0:00-0:05, Full body, hook
+
+- Shot: Full body, waist up to full length, frontal.
+- Camera: slow dolly-in, medium shot closing toward the model.
+- Motion: model stands straight and smiles, both hands adjust the shirt collar, then one hand slides down the front placket.
+- Keyframes: 1.2s hands on the collar, 3.7s hand sliding down the placket.
+- Purpose: hook the viewer with the clean white shirt and the sharp collar.
+
+### Scene 2 — 0:05-0:10, Full body, fit and movement
+
+- Shot: Full body, frontal to three-quarter turn.
+- Camera: slow tracking shot, following the model as she turns.
+- Motion: model turns slowly to the side and back, one hand on the hip, the other lightly holding the shirt hem so the oversized cut and the drape show.
+- Keyframes: 6.1s mid-turn with hand on hip, 8.5s back to front with hand on the hem.
+- Purpose: show the fit, the oversized cut, and how the fabric moves.
+
+### Scene 3 — 0:10-0:15, Close-up, detail and close
+
+- Shot: Close-up on the chest and collar, then a slight pull to medium shot.
+- Camera: slow dolly-in on the collar and buttons, ending on a warm smile.
+- Motion: model touches the top button with two fingers, then smooths the collar with one hand and smiles at the camera.
+- Keyframes: 11.0s fingers on the top button, 13.4s hand smoothing the collar.
+- Purpose: show the detail (collar, buttons, fabric) and close with a friendly smile.
+
+## Scene prompts
+
+### Scene 1 — 0:00-0:05
+
+```
+Motion Control mode, motion strength 70/100: replicate the storyboard for scene 1 from 0:00 to 0:05 as precisely as possible, matching the key poses at 1.2s and 3.7s, pose, gestures, rhythm, timing, and camera direction exactly. Keep the same model identity and face consistent throughout, wearing the exact plain white oversized long-sleeve shirt with a sharp collar, black chinos, a black hijab, a brown crossbody bag, and white sneakers, do not change its color or style, cool cotton that stays neat and pairs easily with chinos or jeans for a clean daily look. Slow dolly-in, medium shot closing toward the model, no zoom. Output 1080x1920, 60fps, 9:16, photorealistic, smooth realistic motion, no morphing, no extra fingers, vertical 9:16
+```
+
+### Scene 2 — 0:05-0:10
+
+```
+Motion Control mode, motion strength 70/100: replicate the storyboard for scene 2 from 0:05 to 0:10 as precisely as possible, continuing seamlessly from the previous segment and matching the key poses at 6.1s and 8.5s, pose, gestures, rhythm, timing, and camera direction exactly. Keep the same model identity and face consistent throughout, wearing the exact plain white oversized long-sleeve shirt with a sharp collar, black chinos, a black hijab, a brown crossbody bag, and white sneakers, do not change its color or style, cool cotton that stays neat and pairs easily with chinos or jeans for a clean daily look. Slow tracking shot following the model as she turns, no zoom. Output 1080x1920, 60fps, 9:16, photorealistic, smooth realistic motion, no morphing, no extra fingers, vertical 9:16
+```
+
+### Scene 3 — 0:10-0:15
+
+```
+Motion Control mode, motion strength 70/100: replicate the storyboard for scene 3 from 0:10 to 0:15 as precisely as possible, continuing seamlessly from the previous segment and matching the key poses at 11.0s and 13.4s, pose, gestures, rhythm, timing, and camera direction exactly. Keep the same model identity and face consistent throughout, wearing the exact plain white oversized long-sleeve shirt with a sharp collar, black chinos, a black hijab, a brown crossbody bag, and white sneakers, do not change its color or style, cool cotton that stays neat and pairs easily with chinos or jeans for a clean daily look. Slow dolly-in on the collar and buttons, ending on a warm smile, no zoom. Output 1080x1920, 60fps, 9:16, photorealistic, smooth realistic motion, no morphing, no extra fingers, vertical 9:16
+```
+
+## Caption
+
+```
+Kemeja putih polos, tapi potongannya yang bikin beda 🤍
+Bahan katun adem, kerah tegas, jatuhannya rapi.
+Oversized tapi tetap sopan, gampang dipaduin chino atau jeans.
+Satu kemeja buat kerja, kuliah, sampai hangout.
+Cek keranjang kuning atau link di bio sebelum kehabisan!
+#KemejaPutih #KemejaPolos #OotdHijab #FashionHijab #KemejaCewek #DailyOutfit #HijabStyle
+```
+
+## Negative prompt
+
+```
+no identity changes, no face swapping, no clothing changes, no body proportion changes, no additional characters, no invented gestures, no random camera movements, no distorted hands, no extra fingers
+```
+
+## QC
+
+- Wajah dan outfit sama di semua scene: kemeja putih polos, chino hitam, hijab hitam, tas coklat, sneakers putih.
+- Timestamp keyframe masuk dalam rentang scene-nya (1.2 dan 3.7 di scene 1; 6.1 dan 8.5 di scene 2; 11.0 dan 13.4 di scene 3).
+- Semua prompt membawa 1080x1920, 60fps, dan 9:16.
+- Kamera bergerak di tiap scene (dolly-in, tracking, dolly-in), tanpa zoom.

@@ -21,9 +21,9 @@ Send a product photo and a motion reference video (plus a model photo when you h
 1. Read the product photo and list its selling points.
 2. Probe the reference video and extract keyframes with ffmpeg.
 3. Split the video into scenes of at most 5 seconds each.
-4. Write one motion-control prompt per scene, ready to paste into Seedance or Dreamina.
-5. Write a sales caption with hashtags for TikTok and Shopee.
-6. Run a QC check before delivery.
+4. Build a storyboard, one block per scene: time, shot, camera, motion, keyframes, purpose.
+5. Write one motion-control prompt per scene, ready to paste into Seedance or Dreamina.
+6. Write a sales caption with hashtags for TikTok and Shopee.
 
 Output lock: 1080x1920, 60fps, 9:16, vertical. Motion strength 70 out of 100 unless you set another value.
 
@@ -31,6 +31,7 @@ Output lock: 1080x1920, 60fps, 9:16, vertical. Motion strength 70 out of 100 unl
 
 - `SKILL.md` — the full workflow, the scene prompt template, the caption format, and the QC checklist.
 - `references/motion-presets.md` — two ready to paste motion presets: Derry "Dance Gesture Ceria" (14.6s, static locked medium shot) and Klan Anime "Pose Elegan + Push-In" (18.6s, slow dolly-in).
+- `references/storyboard-example-kemeja.md` — a full storyboard example: a plain white shirt, 3 scenes, 15 seconds, with the storyboard, the scene prompts, and the caption.
 
 ## Master prompt
 

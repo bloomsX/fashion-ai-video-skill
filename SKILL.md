@@ -1,6 +1,6 @@
 ---
 name: fashion-ai-video
-description: Build motion-control fashion video prompts and sales captions from a product photo and a reference video. Produces Seedance and Dreamina ready per-scene prompts at 1080x1920 60fps 9:16 plus a TikTok and Shopee sales caption. Use this skill whenever the user sends a product photo, a model photo, or a motion reference video for a fashion video, asks for motion control prompts, Seedance prompts, a fashion video workflow, or a sales caption for a fashion product, even if they do not name the skill.
+description: Build motion-control fashion video storyboards, prompts, and sales captions from a product photo and a reference video. Produces Seedance and Dreamina ready per-scene prompts at 1080x1920 60fps 9:16 plus a TikTok and Shopee sales caption. Use this skill whenever the user sends a product photo, a model photo, or a motion reference video for a fashion video, asks for motion control prompts, Seedance prompts, a fashion video workflow, a storyboard, or a sales caption for a fashion product, even if they do not name the skill.
 ---
 
 # Fashion AI Video
@@ -54,7 +54,17 @@ This skill captures the workflow of the Fashion AI Video Tool Space (`fashion-ai
 - Number the scenes in order. Give each scene a start time, an end time, a shot type, and a short title.
 - Each scene uses the 2 keyframes that fall inside its time range.
 
-### 5. Write one prompt per scene
+### 5. Build the storyboard
+
+- Build the storyboard after the scene split and before you write the prompts.
+- Write one block per scene. Each block names the time range, the shot type, the camera movement, the motion and the poses, the keyframe timestamps, and the purpose of the scene.
+- Shot types to use: Full body for the opening pose and the main movement, Medium shot for the closing pose, Close-up for a product detail.
+- Name the camera movement in every scene. Camera movement is required in every shot. Only zoom in and zoom out are banned.
+- Give each scene one job. Scene 1 hooks the viewer. Scene 2 shows the fit and the movement. Scene 3 shows the detail and closes the video.
+- When there is no reference video, the storyboard defines the poses. Write the poses from the product, not from a video.
+- Read `references/storyboard-example-kemeja.md` for a full example: a plain white shirt, 3 scenes, 15 seconds, with the storyboard, the scene prompts, and the caption.
+
+### 6. Write one prompt per scene
 
 - Use the template below. Fill every field from the real inputs. Do not invent poses, outfits, or camera moves that are not in the reference.
 - Keep the model identity and the face consistent in every scene.
@@ -72,7 +82,7 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 - For later scenes, start with "continuing seamlessly from the previous segment and matching the key poses at Ts and Ts".
 - Shot types to use: Full body for the opening pose and the main movement, Medium shot for the closing pose.
 
-### 6. Write the sales caption
+### 7. Write the sales caption
 
 - Open with a question that names the product and its main appeal.
 - Write 3 to 4 short lines, one selling point per line, in plain words.
@@ -80,7 +90,7 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 - Add 5 to 7 hashtags. Start with the product and the category, then daily use, then formal use, then outfit and fashion tags.
 - Keep the whole caption in Bahasa Indonesia unless the user asks for another language.
 
-### 7. Run the QC check before delivery
+### 8. Run the QC check before delivery
 
 - The face and the outfit stay the same in every scene.
 - The outfit colour and style match the product photo.
@@ -110,6 +120,7 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 ## Delivery format
 
 - Give one scene prompt per copy box, in order, each in its own code block.
+- Give the storyboard first, one block per scene, before the prompt boxes.
 - Give the sales caption in its own code block.
 - Give the keyframe list as timestamps with one line of pose description each.
 - Say the total scene count, the video duration, and the output lock in one short line before the boxes.
