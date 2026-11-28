@@ -121,8 +121,3 @@ Motion Control mode, motion strength 70/100: replicate the reference video from 
 - The Space's AI features run through the provider the user picks in Pengaturan AI. Without a key, or when the provider is unreachable, the tool falls back to its built-in inference.
 - The file picker inside the Muse app WebView is blocked on the user's phone. The tap reaches the button but the file chooser never opens. Use chat-sent files instead, through the Space's "dari Kiriman Chat" panel, or open Muse in a real browser.
 - Video generation is blocked in the sandbox. Never claim a video was generated here. The deliverable is always prompts and captions for the user's own Seedance or Dreamina app.
-
-## Worked example
-
-- Read `references/worked-example.md` for a complete verified run: the Hijab Polos Abu-Abu project, 4 scenes, 8 keyframes, 18.45 second reference video, with every scene prompt and the caption verbatim.
-- Use it as the format reference when you write new scene prompts. Match its structure, not its product.

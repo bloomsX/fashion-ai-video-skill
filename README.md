@@ -31,7 +31,6 @@ Output lock: 1080x1920, 60fps, 9:16, vertical. Motion strength 70 out of 100 unl
 
 - `SKILL.md` — the full workflow, the scene prompt template, the caption format, and the QC checklist.
 - `references/motion-presets.md` — two ready to paste motion presets: Derry "Dance Gesture Ceria" (14.6s, static locked medium shot) and Klan Anime "Pose Elegan + Push-In" (18.6s, slow dolly-in).
-- `references/worked-example.md` — a complete verified run: the Hijab Polos Abu-Abu project, 4 scenes, 8 keyframes, with every scene prompt and the caption verbatim.
 
 ## Master prompt
 
